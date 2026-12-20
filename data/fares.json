@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T15:39:09Z",
- "run_started_at": "2026-12-19T15:25:16Z",
+ "generated_at": "2026-12-20T15:53:15Z",
+ "run_started_at": "2026-12-20T15:36:43Z",
  "source": "Google Flights via fast-flights (no API key)",
  "passengers": {
   "adults": 2,
@@ -11,7 +11,7 @@
  "trip": "one-way, economy",
  "dates_searched": [
   "2027-01-12",
-  "2027-02-02",
+  "2027-02-09",
   "2027-03-09"
  ],
  "frontier_competitive_pct": 10.0,
@@ -124,9 +124,9 @@
   "PBI": "DJT"
  },
  "stats": {
-  "requests": 225,
-  "ok": 0,
-  "no_data": 75,
+  "requests": 226,
+  "ok": 1,
+  "no_data": 74,
   "stale": 0,
   "error": 0,
   "pairs_this_run": 75
@@ -137,7 +137,6 @@
   "TPA-california",
   "TPA-cascades",
   "TPA-maine",
-  "TPA-yellowstone",
   "TPA-adirondacks",
   "MCO-denver",
   "MCO-california",
@@ -176,7 +175,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:25:16Z",
+   "last_checked": "2026-12-20T15:36:43Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -184,11 +183,11 @@
      "dest": "DEN",
      "group": "denver",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:25:16Z",
-     "last_success": "2026-12-19T15:25:16Z",
+     "last_checked": "2026-12-20T15:36:43Z",
+     "last_success": "2026-12-20T15:36:43Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -213,7 +212,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:26:15Z",
+   "last_checked": "2026-12-20T15:37:54Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -221,11 +220,11 @@
      "dest": "LAX",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:25:27Z",
-     "last_success": "2026-12-19T15:25:27Z",
+     "last_checked": "2026-12-20T15:37:06Z",
+     "last_success": "2026-12-20T15:37:06Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -237,11 +236,11 @@
      "dest": "SAN",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:25:51Z",
-     "last_success": "2026-12-19T15:25:51Z",
+     "last_checked": "2026-12-20T15:37:20Z",
+     "last_success": "2026-12-20T15:37:20Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -253,11 +252,11 @@
      "dest": "SFO",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:26:00Z",
-     "last_success": "2026-12-19T15:26:00Z",
+     "last_checked": "2026-12-20T15:37:27Z",
+     "last_success": "2026-12-20T15:37:27Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -269,11 +268,11 @@
      "dest": "OAK",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:26:08Z",
-     "last_success": "2026-12-19T15:26:08Z",
+     "last_checked": "2026-12-20T15:37:35Z",
+     "last_success": "2026-12-20T15:37:35Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -285,11 +284,11 @@
      "dest": "BUR",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:26:15Z",
-     "last_success": "2026-12-19T15:26:15Z",
+     "last_checked": "2026-12-20T15:37:54Z",
+     "last_success": "2026-12-20T15:37:54Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -311,7 +310,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:26:39Z",
+   "last_checked": "2026-12-20T15:38:15Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -319,11 +318,11 @@
      "dest": "SEA",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:26:23Z",
-     "last_success": "2026-12-19T15:26:23Z",
+     "last_checked": "2026-12-20T15:38:07Z",
+     "last_success": "2026-12-20T15:38:07Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -335,11 +334,11 @@
      "dest": "PDX",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:26:39Z",
-     "last_success": "2026-12-19T15:26:39Z",
+     "last_checked": "2026-12-20T15:38:15Z",
+     "last_success": "2026-12-20T15:38:15Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -361,7 +360,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:27:05Z",
+   "last_checked": "2026-12-20T15:38:44Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -369,11 +368,11 @@
      "dest": "PWM",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:26:53Z",
-     "last_success": "2026-12-19T15:26:53Z",
+     "last_checked": "2026-12-20T15:38:31Z",
+     "last_success": "2026-12-20T15:38:31Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -385,11 +384,11 @@
      "dest": "BGR",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:27:05Z",
-     "last_success": "2026-12-19T15:27:05Z",
+     "last_checked": "2026-12-20T15:38:44Z",
+     "last_success": "2026-12-20T15:38:44Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -404,27 +403,56 @@
    "group": "yellowstone",
    "group_name": "Yellowstone",
    "primary": "JAC",
-   "status": "no_data",
+   "status": "ok",
    "airport_statuses": {
     "JAC": "no_data",
     "BZN": "no_data",
-    "IDA": "no_data"
+    "IDA": "ok"
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:27:28Z",
-   "best": null,
+   "last_checked": "2026-12-20T15:39:35Z",
+   "best": {
+    "carrier_code": "AA",
+    "carrier": "American",
+    "is_frontier": false,
+    "date": "2027-02-09",
+    "price_pp": 210,
+    "stops": 1,
+    "depart_time": "07:00",
+    "arrive_time": "13:12",
+    "duration_min": 492,
+    "legs": [
+     {
+      "from": "TPA",
+      "to": "DFW",
+      "dep": "07:00",
+      "flight": "AA2505"
+     },
+     {
+      "from": "DFW",
+      "to": "IDA",
+      "dep": "10:50",
+      "flight": "AA6434"
+     }
+    ],
+    "total": 1260,
+    "total_basis": "per_person_x_party",
+    "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0lEQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD",
+    "dest": "IDA",
+    "option_status": "ok"
+   },
    "frontier": null,
    "options": [
     {
      "dest": "JAC",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:27:13Z",
-     "last_success": "2026-12-19T15:27:13Z",
+     "last_checked": "2026-12-20T15:39:06Z",
+     "last_success": "2026-12-20T15:39:06Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -436,11 +464,11 @@
      "dest": "BZN",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:27:21Z",
-     "last_success": "2026-12-19T15:27:21Z",
+     "last_checked": "2026-12-20T15:39:16Z",
+     "last_success": "2026-12-20T15:39:16Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -451,18 +479,137 @@
     {
      "dest": "IDA",
      "group": "yellowstone",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:27:28Z",
-     "last_success": "2026-12-19T15:27:28Z",
+     "status": "ok",
+     "last_checked": "2026-12-20T15:39:35Z",
+     "last_success": "2026-12-20T15:39:35Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 210,
+       "stops": 1,
+       "depart_time": "07:00",
+       "arrive_time": "13:12",
+       "duration_min": 492,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "07:00",
+         "flight": "AA2505"
+        },
+        {
+         "from": "DFW",
+         "to": "IDA",
+         "dep": "10:50",
+         "flight": "AA6434"
+        }
+       ],
+       "total": 1260,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0lEQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 210,
+       "stops": 1,
+       "depart_time": "08:02",
+       "arrive_time": "13:28",
+       "duration_min": 446,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "08:02",
+         "flight": "UA1703"
+        },
+        {
+         "from": "DEN",
+         "to": "IDA",
+         "dep": "11:45",
+         "flight": "UA2814"
+        }
+       ],
+       "total": 1260,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0lEQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 315,
+       "stops": 2,
+       "depart_time": "14:36",
+       "arrive_time": "23:02",
+       "duration_min": 626,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "MSP",
+         "dep": "14:36",
+         "flight": "DL2194"
+        },
+        {
+         "from": "MSP",
+         "to": "SLC",
+         "dep": "18:10",
+         "flight": "DL2607"
+        },
+        {
+         "from": "SLC",
+         "to": "IDA",
+         "dep": "21:50",
+         "flight": "DL2608"
+        }
+       ],
+       "total": 1890,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0lEQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 352,
+       "stops": 1,
+       "depart_time": "18:00",
+       "arrive_time": "22:52",
+       "duration_min": 1852,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SEA",
+         "dep": "18:00",
+         "flight": "AS326"
+        },
+        {
+         "from": "SEA",
+         "to": "IDA",
+         "dep": "20:04",
+         "flight": "AS3422"
+        }
+       ],
+       "total": 2112,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0lEQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      }
+     ]
     }
    ]
   },
@@ -478,7 +625,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:27:45Z",
+   "last_checked": "2026-12-20T15:40:35Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -486,652 +633,301 @@
      "dest": "ALB",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:27:37Z",
-     "last_success": "2026-12-19T15:27:37Z",
+     "last_checked": "2026-12-20T15:40:03Z",
+     "last_success": "2026-12-20T15:40:03Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "SYR",
-     "group": "adirondacks",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:27:45Z",
-     "last_success": "2026-12-19T15:27:45Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "MCO",
-   "group": "denver",
-   "group_name": "Denver",
-   "primary": "DEN",
-   "status": "no_data",
-   "airport_statuses": {
-    "DEN": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:27:52Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "DEN",
-     "group": "denver",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:27:52Z",
-     "last_success": "2026-12-19T15:27:52Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "MCO",
-   "group": "california",
-   "group_name": "California",
-   "primary": null,
-   "status": "no_data",
-   "airport_statuses": {
-    "LAX": "no_data",
-    "SAN": "no_data",
-    "SFO": "no_data",
-    "OAK": "no_data",
-    "BUR": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:28:50Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "LAX",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:28:00Z",
-     "last_success": "2026-12-19T15:28:00Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "SAN",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:28:09Z",
-     "last_success": "2026-12-19T15:28:09Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "SFO",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:28:19Z",
-     "last_success": "2026-12-19T15:28:19Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "OAK",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:28:41Z",
-     "last_success": "2026-12-19T15:28:41Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "BUR",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:28:50Z",
-     "last_success": "2026-12-19T15:28:50Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "MCO",
-   "group": "cascades",
-   "group_name": "Cascades",
-   "primary": null,
-   "status": "no_data",
-   "airport_statuses": {
-    "SEA": "no_data",
-    "PDX": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:29:09Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "SEA",
-     "group": "cascades",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:29:00Z",
-     "last_success": "2026-12-19T15:29:00Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "PDX",
-     "group": "cascades",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:29:09Z",
-     "last_success": "2026-12-19T15:29:09Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "MCO",
-   "group": "maine",
-   "group_name": "Maine",
-   "primary": null,
-   "status": "no_data",
-   "airport_statuses": {
-    "PWM": "no_data",
-    "BGR": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:29:38Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "PWM",
-     "group": "maine",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:29:17Z",
-     "last_success": "2026-12-19T15:29:17Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "BGR",
-     "group": "maine",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:29:38Z",
-     "last_success": "2026-12-19T15:29:38Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "MCO",
-   "group": "yellowstone",
-   "group_name": "Yellowstone",
-   "primary": "JAC",
-   "status": "no_data",
-   "airport_statuses": {
-    "JAC": "no_data",
-    "BZN": "no_data",
-    "IDA": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:30:09Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "JAC",
-     "group": "yellowstone",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:29:51Z",
-     "last_success": "2026-12-19T15:29:51Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "BZN",
-     "group": "yellowstone",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:29:59Z",
-     "last_success": "2026-12-19T15:29:59Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "IDA",
-     "group": "yellowstone",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:30:09Z",
-     "last_success": "2026-12-19T15:30:09Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "MCO",
-   "group": "adirondacks",
-   "group_name": "Adirondacks",
-   "primary": "ALB",
-   "status": "no_data",
-   "airport_statuses": {
-    "ALB": "no_data",
-    "SYR": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:30:24Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "ALB",
-     "group": "adirondacks",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:30:16Z",
-     "last_success": "2026-12-19T15:30:16Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "SYR",
-     "group": "adirondacks",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:30:24Z",
-     "last_success": "2026-12-19T15:30:24Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "FLL",
-   "group": "denver",
-   "group_name": "Denver",
-   "primary": "DEN",
-   "status": "no_data",
-   "airport_statuses": {
-    "DEN": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:30:32Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "DEN",
-     "group": "denver",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:30:32Z",
-     "last_success": "2026-12-19T15:30:32Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "FLL",
-   "group": "california",
-   "group_name": "California",
-   "primary": null,
-   "status": "no_data",
-   "airport_statuses": {
-    "LAX": "no_data",
-    "SAN": "no_data",
-    "SFO": "no_data",
-    "OAK": "no_data",
-    "BUR": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:31:22Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "LAX",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:30:41Z",
-     "last_success": "2026-12-19T15:30:41Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "SAN",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:30:54Z",
-     "last_success": "2026-12-19T15:30:54Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "SFO",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:31:03Z",
-     "last_success": "2026-12-19T15:31:03Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "OAK",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:31:09Z",
-     "last_success": "2026-12-19T15:31:09Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "BUR",
-     "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:31:22Z",
-     "last_success": "2026-12-19T15:31:22Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "FLL",
-   "group": "cascades",
-   "group_name": "Cascades",
-   "primary": null,
-   "status": "no_data",
-   "airport_statuses": {
-    "SEA": "no_data",
-    "PDX": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:31:43Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "SEA",
-     "group": "cascades",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:31:30Z",
-     "last_success": "2026-12-19T15:31:30Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "PDX",
-     "group": "cascades",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:31:43Z",
-     "last_success": "2026-12-19T15:31:43Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "FLL",
-   "group": "maine",
-   "group_name": "Maine",
-   "primary": null,
-   "status": "no_data",
-   "airport_statuses": {
-    "PWM": "no_data",
-    "BGR": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:32:09Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "PWM",
-     "group": "maine",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:32:01Z",
-     "last_success": "2026-12-19T15:32:01Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    },
-    {
-     "dest": "BGR",
-     "group": "maine",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:32:09Z",
-     "last_success": "2026-12-19T15:32:09Z",
-     "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
-      "2027-03-09"
-     ],
-     "source": "google_flights (fast-flights)",
-     "errors": [],
-     "notes": [],
-     "fares": []
-    }
-   ]
-  },
-  {
-   "origin": "FLL",
-   "group": "yellowstone",
-   "group_name": "Yellowstone",
-   "primary": "JAC",
-   "status": "no_data",
-   "airport_statuses": {
-    "JAC": "no_data",
-    "BZN": "no_data",
-    "IDA": "no_data"
-   },
-   "has_stale": false,
-   "has_errors": false,
-   "last_checked": "2026-12-19T15:33:08Z",
-   "best": null,
-   "frontier": null,
-   "options": [
-    {
-     "dest": "JAC",
-     "group": "yellowstone",
-     "status": "no_data",
-     "last_checked": "2026-12-19T15:32:16Z",
-     "last_success": "2026-12-19T15:32:16Z",
-     "dates_searched": [
-      "2027-02-02",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
      "errors": [
-      "2027-01-12: Google Flights page not parseable (no results script)"
+      "2027-02-09: Google Flights page not parseable (captcha/unusual-traffic page)"
      ],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "SYR",
+     "group": "adirondacks",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:40:35Z",
+     "last_success": "2026-12-20T15:40:35Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "MCO",
+   "group": "denver",
+   "group_name": "Denver",
+   "primary": "DEN",
+   "status": "no_data",
+   "airport_statuses": {
+    "DEN": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:40:54Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "DEN",
+     "group": "denver",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:40:54Z",
+     "last_success": "2026-12-20T15:40:54Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "MCO",
+   "group": "california",
+   "group_name": "California",
+   "primary": null,
+   "status": "no_data",
+   "airport_statuses": {
+    "LAX": "no_data",
+    "SAN": "no_data",
+    "SFO": "no_data",
+    "OAK": "no_data",
+    "BUR": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:41:52Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "LAX",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:41:02Z",
+     "last_success": "2026-12-20T15:41:02Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "SAN",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:41:21Z",
+     "last_success": "2026-12-20T15:41:21Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "SFO",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:41:32Z",
+     "last_success": "2026-12-20T15:41:32Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "OAK",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:41:39Z",
+     "last_success": "2026-12-20T15:41:39Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "BUR",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:41:52Z",
+     "last_success": "2026-12-20T15:41:52Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "MCO",
+   "group": "cascades",
+   "group_name": "Cascades",
+   "primary": null,
+   "status": "no_data",
+   "airport_statuses": {
+    "SEA": "no_data",
+    "PDX": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:42:12Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "SEA",
+     "group": "cascades",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:42:01Z",
+     "last_success": "2026-12-20T15:42:01Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "PDX",
+     "group": "cascades",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:42:12Z",
+     "last_success": "2026-12-20T15:42:12Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "MCO",
+   "group": "maine",
+   "group_name": "Maine",
+   "primary": null,
+   "status": "no_data",
+   "airport_statuses": {
+    "PWM": "no_data",
+    "BGR": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:42:27Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "PWM",
+     "group": "maine",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:42:20Z",
+     "last_success": "2026-12-20T15:42:20Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "BGR",
+     "group": "maine",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:42:27Z",
+     "last_success": "2026-12-20T15:42:27Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "MCO",
+   "group": "yellowstone",
+   "group_name": "Yellowstone",
+   "primary": "JAC",
+   "status": "no_data",
+   "airport_statuses": {
+    "JAC": "no_data",
+    "BZN": "no_data",
+    "IDA": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:42:50Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "JAC",
+     "group": "yellowstone",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:42:34Z",
+     "last_success": "2026-12-20T15:42:34Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
      "notes": [],
      "fares": []
     },
@@ -1139,11 +935,11 @@
      "dest": "BZN",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:32:59Z",
-     "last_success": "2026-12-19T15:32:59Z",
+     "last_checked": "2026-12-20T15:42:42Z",
+     "last_success": "2026-12-20T15:42:42Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1155,11 +951,363 @@
      "dest": "IDA",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:33:08Z",
-     "last_success": "2026-12-19T15:33:08Z",
+     "last_checked": "2026-12-20T15:42:50Z",
+     "last_success": "2026-12-20T15:42:50Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "MCO",
+   "group": "adirondacks",
+   "group_name": "Adirondacks",
+   "primary": "ALB",
+   "status": "no_data",
+   "airport_statuses": {
+    "ALB": "no_data",
+    "SYR": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:43:30Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "ALB",
+     "group": "adirondacks",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:43:07Z",
+     "last_success": "2026-12-20T15:43:07Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "SYR",
+     "group": "adirondacks",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:43:30Z",
+     "last_success": "2026-12-20T15:43:30Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "FLL",
+   "group": "denver",
+   "group_name": "Denver",
+   "primary": "DEN",
+   "status": "no_data",
+   "airport_statuses": {
+    "DEN": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:43:41Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "DEN",
+     "group": "denver",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:43:41Z",
+     "last_success": "2026-12-20T15:43:41Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [
+      "2027-03-09: Google Flights page not parseable (captcha/unusual-traffic page)"
+     ],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "FLL",
+   "group": "california",
+   "group_name": "California",
+   "primary": null,
+   "status": "no_data",
+   "airport_statuses": {
+    "LAX": "no_data",
+    "SAN": "no_data",
+    "SFO": "no_data",
+    "OAK": "no_data",
+    "BUR": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:45:00Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "LAX",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:44:14Z",
+     "last_success": "2026-12-20T15:44:14Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "SAN",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:44:29Z",
+     "last_success": "2026-12-20T15:44:29Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "SFO",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:44:36Z",
+     "last_success": "2026-12-20T15:44:36Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "OAK",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:44:50Z",
+     "last_success": "2026-12-20T15:44:50Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "BUR",
+     "group": "california",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:45:00Z",
+     "last_success": "2026-12-20T15:45:00Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "FLL",
+   "group": "cascades",
+   "group_name": "Cascades",
+   "primary": null,
+   "status": "no_data",
+   "airport_statuses": {
+    "SEA": "no_data",
+    "PDX": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:45:25Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "SEA",
+     "group": "cascades",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:45:12Z",
+     "last_success": "2026-12-20T15:45:12Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "PDX",
+     "group": "cascades",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:45:25Z",
+     "last_success": "2026-12-20T15:45:25Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "FLL",
+   "group": "maine",
+   "group_name": "Maine",
+   "primary": null,
+   "status": "no_data",
+   "airport_statuses": {
+    "PWM": "no_data",
+    "BGR": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:45:53Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "PWM",
+     "group": "maine",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:45:46Z",
+     "last_success": "2026-12-20T15:45:46Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "BGR",
+     "group": "maine",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:45:53Z",
+     "last_success": "2026-12-20T15:45:53Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    }
+   ]
+  },
+  {
+   "origin": "FLL",
+   "group": "yellowstone",
+   "group_name": "Yellowstone",
+   "primary": "JAC",
+   "status": "no_data",
+   "airport_statuses": {
+    "JAC": "no_data",
+    "BZN": "no_data",
+    "IDA": "no_data"
+   },
+   "has_stale": false,
+   "has_errors": false,
+   "last_checked": "2026-12-20T15:46:28Z",
+   "best": null,
+   "frontier": null,
+   "options": [
+    {
+     "dest": "JAC",
+     "group": "yellowstone",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:46:01Z",
+     "last_success": "2026-12-20T15:46:01Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "BZN",
+     "group": "yellowstone",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:46:14Z",
+     "last_success": "2026-12-20T15:46:14Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09"
+     ],
+     "source": "google_flights (fast-flights)",
+     "errors": [],
+     "notes": [],
+     "fares": []
+    },
+    {
+     "dest": "IDA",
+     "group": "yellowstone",
+     "status": "no_data",
+     "last_checked": "2026-12-20T15:46:28Z",
+     "last_success": "2026-12-20T15:46:28Z",
+     "dates_searched": [
+      "2027-01-12",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1181,7 +1329,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:33:42Z",
+   "last_checked": "2026-12-20T15:46:48Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1189,11 +1337,11 @@
      "dest": "ALB",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:33:27Z",
-     "last_success": "2026-12-19T15:33:27Z",
+     "last_checked": "2026-12-20T15:46:37Z",
+     "last_success": "2026-12-20T15:46:37Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1205,11 +1353,11 @@
      "dest": "SYR",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:33:42Z",
-     "last_success": "2026-12-19T15:33:42Z",
+     "last_checked": "2026-12-20T15:46:48Z",
+     "last_success": "2026-12-20T15:46:48Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1230,7 +1378,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:33:50Z",
+   "last_checked": "2026-12-20T15:46:56Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1238,11 +1386,11 @@
      "dest": "DEN",
      "group": "denver",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:33:50Z",
-     "last_success": "2026-12-19T15:33:50Z",
+     "last_checked": "2026-12-20T15:46:56Z",
+     "last_success": "2026-12-20T15:46:56Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1268,7 +1416,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:34:44Z",
+   "last_checked": "2026-12-20T15:47:52Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1276,11 +1424,11 @@
      "dest": "LAX",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:34:02Z",
-     "last_success": "2026-12-19T15:34:02Z",
+     "last_checked": "2026-12-20T15:47:07Z",
+     "last_success": "2026-12-20T15:47:07Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1293,11 +1441,11 @@
      "dest": "SAN",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:34:14Z",
-     "last_success": "2026-12-19T15:34:14Z",
+     "last_checked": "2026-12-20T15:47:18Z",
+     "last_success": "2026-12-20T15:47:18Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1310,11 +1458,11 @@
      "dest": "SFO",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:34:27Z",
-     "last_success": "2026-12-19T15:34:27Z",
+     "last_checked": "2026-12-20T15:47:26Z",
+     "last_success": "2026-12-20T15:47:26Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1327,11 +1475,11 @@
      "dest": "OAK",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:34:36Z",
-     "last_success": "2026-12-19T15:34:36Z",
+     "last_checked": "2026-12-20T15:47:44Z",
+     "last_success": "2026-12-20T15:47:44Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1344,11 +1492,11 @@
      "dest": "BUR",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:34:44Z",
-     "last_success": "2026-12-19T15:34:44Z",
+     "last_checked": "2026-12-20T15:47:52Z",
+     "last_success": "2026-12-20T15:47:52Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1371,7 +1519,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:34:59Z",
+   "last_checked": "2026-12-20T15:48:08Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1379,11 +1527,11 @@
      "dest": "SEA",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:34:53Z",
-     "last_success": "2026-12-19T15:34:53Z",
+     "last_checked": "2026-12-20T15:48:00Z",
+     "last_success": "2026-12-20T15:48:00Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1396,11 +1544,11 @@
      "dest": "PDX",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:34:59Z",
-     "last_success": "2026-12-19T15:34:59Z",
+     "last_checked": "2026-12-20T15:48:08Z",
+     "last_success": "2026-12-20T15:48:08Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1423,7 +1571,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:35:21Z",
+   "last_checked": "2026-12-20T15:48:51Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1431,15 +1579,16 @@
      "dest": "PWM",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:35:12Z",
-     "last_success": "2026-12-19T15:35:12Z",
+     "last_checked": "2026-12-20T15:48:17Z",
+     "last_success": "2026-12-20T15:48:17Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
-     "errors": [],
+     "errors": [
+      "2027-02-09: Google Flights page not parseable (no results script)"
+     ],
      "notes": [],
      "fares": [],
      "searched_as": "DJT-PWM"
@@ -1448,11 +1597,11 @@
      "dest": "BGR",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:35:21Z",
-     "last_success": "2026-12-19T15:35:21Z",
+     "last_checked": "2026-12-20T15:48:51Z",
+     "last_success": "2026-12-20T15:48:51Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1476,7 +1625,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:35:57Z",
+   "last_checked": "2026-12-20T15:49:18Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1484,11 +1633,11 @@
      "dest": "JAC",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:35:34Z",
-     "last_success": "2026-12-19T15:35:34Z",
+     "last_checked": "2026-12-20T15:49:01Z",
+     "last_success": "2026-12-20T15:49:01Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1501,11 +1650,11 @@
      "dest": "BZN",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:35:45Z",
-     "last_success": "2026-12-19T15:35:45Z",
+     "last_checked": "2026-12-20T15:49:10Z",
+     "last_success": "2026-12-20T15:49:10Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1518,11 +1667,11 @@
      "dest": "IDA",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:35:57Z",
-     "last_success": "2026-12-19T15:35:57Z",
+     "last_checked": "2026-12-20T15:49:18Z",
+     "last_success": "2026-12-20T15:49:18Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1545,7 +1694,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:36:17Z",
+   "last_checked": "2026-12-20T15:49:35Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1553,11 +1702,11 @@
      "dest": "ALB",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:36:08Z",
-     "last_success": "2026-12-19T15:36:08Z",
+     "last_checked": "2026-12-20T15:49:26Z",
+     "last_success": "2026-12-20T15:49:26Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1570,11 +1719,11 @@
      "dest": "SYR",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:36:17Z",
-     "last_success": "2026-12-19T15:36:17Z",
+     "last_checked": "2026-12-20T15:49:35Z",
+     "last_success": "2026-12-20T15:49:35Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1596,7 +1745,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:36:25Z",
+   "last_checked": "2026-12-20T15:49:50Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1604,11 +1753,11 @@
      "dest": "DEN",
      "group": "denver",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:36:25Z",
-     "last_success": "2026-12-19T15:36:25Z",
+     "last_checked": "2026-12-20T15:49:50Z",
+     "last_success": "2026-12-20T15:49:50Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1633,7 +1782,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:37:32Z",
+   "last_checked": "2026-12-20T15:50:50Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1641,29 +1790,27 @@
      "dest": "LAX",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:36:44Z",
-     "last_success": "2026-12-19T15:36:44Z",
+     "last_checked": "2026-12-20T15:50:09Z",
+     "last_success": "2026-12-20T15:50:09Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
      "errors": [],
-     "notes": [
-      "Google found no flights; it suggests nearby airports (origin or destination side): MLB (34 mi, from $260), DJT (70 mi, from $189), MCO (76 mi, from $124), DAB (112 mi, from $260)"
-     ],
+     "notes": [],
      "fares": []
     },
     {
      "dest": "SAN",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:37:04Z",
-     "last_success": "2026-12-19T15:37:04Z",
+     "last_checked": "2026-12-20T15:50:22Z",
+     "last_success": "2026-12-20T15:50:22Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1675,29 +1822,27 @@
      "dest": "SFO",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:37:13Z",
-     "last_success": "2026-12-19T15:37:13Z",
+     "last_checked": "2026-12-20T15:50:31Z",
+     "last_success": "2026-12-20T15:50:31Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
      "errors": [],
-     "notes": [
-      "Google found no flights; it suggests nearby airports (origin or destination side): MLB (34 mi, from $240), DJT (70 mi, from $189), MCO (76 mi, from $139), DAB (112 mi, from $280)"
-     ],
+     "notes": [],
      "fares": []
     },
     {
      "dest": "OAK",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:37:21Z",
-     "last_success": "2026-12-19T15:37:21Z",
+     "last_checked": "2026-12-20T15:50:42Z",
+     "last_success": "2026-12-20T15:50:42Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1709,11 +1854,11 @@
      "dest": "BUR",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:37:32Z",
-     "last_success": "2026-12-19T15:37:32Z",
+     "last_checked": "2026-12-20T15:50:50Z",
+     "last_success": "2026-12-20T15:50:50Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1735,7 +1880,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:37:54Z",
+   "last_checked": "2026-12-20T15:51:42Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1743,15 +1888,16 @@
      "dest": "SEA",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:37:46Z",
-     "last_success": "2026-12-19T15:37:46Z",
+     "last_checked": "2026-12-20T15:51:11Z",
+     "last_success": "2026-12-20T15:51:11Z",
      "dates_searched": [
-      "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
-     "errors": [],
+     "errors": [
+      "2027-01-12: Google Flights page not parseable (captcha/unusual-traffic page)"
+     ],
      "notes": [],
      "fares": []
     },
@@ -1759,11 +1905,11 @@
      "dest": "PDX",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:37:54Z",
-     "last_success": "2026-12-19T15:37:54Z",
+     "last_checked": "2026-12-20T15:51:42Z",
+     "last_success": "2026-12-20T15:51:42Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1785,7 +1931,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:38:17Z",
+   "last_checked": "2026-12-20T15:52:15Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1793,11 +1939,11 @@
      "dest": "PWM",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:38:07Z",
-     "last_success": "2026-12-19T15:38:07Z",
+     "last_checked": "2026-12-20T15:52:02Z",
+     "last_success": "2026-12-20T15:52:02Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1809,11 +1955,11 @@
      "dest": "BGR",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:38:17Z",
-     "last_success": "2026-12-19T15:38:17Z",
+     "last_checked": "2026-12-20T15:52:15Z",
+     "last_success": "2026-12-20T15:52:15Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1836,7 +1982,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:38:44Z",
+   "last_checked": "2026-12-20T15:52:46Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1844,11 +1990,11 @@
      "dest": "JAC",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:38:27Z",
-     "last_success": "2026-12-19T15:38:27Z",
+     "last_checked": "2026-12-20T15:52:28Z",
+     "last_success": "2026-12-20T15:52:28Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1860,11 +2006,11 @@
      "dest": "BZN",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:38:35Z",
-     "last_success": "2026-12-19T15:38:35Z",
+     "last_checked": "2026-12-20T15:52:36Z",
+     "last_success": "2026-12-20T15:52:36Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1876,18 +2022,16 @@
      "dest": "IDA",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:38:44Z",
-     "last_success": "2026-12-19T15:38:44Z",
+     "last_checked": "2026-12-20T15:52:46Z",
+     "last_success": "2026-12-20T15:52:46Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
      "errors": [],
-     "notes": [
-      "Google found no flights; it suggests nearby airports (origin or destination side): MLB (34 mi, from $266), DJT (70 mi, from $305), MCO (76 mi, from $210), DAB (112 mi, from $275)"
-     ],
+     "notes": [],
      "fares": []
     }
    ]
@@ -1904,7 +2048,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-19T15:39:02Z",
+   "last_checked": "2026-12-20T15:53:02Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1912,11 +2056,11 @@
      "dest": "ALB",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:38:52Z",
-     "last_success": "2026-12-19T15:38:52Z",
+     "last_checked": "2026-12-20T15:52:54Z",
+     "last_success": "2026-12-20T15:52:54Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
@@ -1928,18 +2072,16 @@
      "dest": "SYR",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-19T15:39:02Z",
-     "last_success": "2026-12-19T15:39:02Z",
+     "last_checked": "2026-12-20T15:53:02Z",
+     "last_success": "2026-12-20T15:53:02Z",
      "dates_searched": [
       "2027-01-12",
-      "2027-02-02",
+      "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
      "errors": [],
-     "notes": [
-      "Google found no flights; it suggests nearby airports (origin or destination side): MLB (34 mi, from $187), DJT (70 mi, from $214), MCO (76 mi, from $137), DAB (112 mi, from $162)"
-     ],
+     "notes": [],
      "fares": []
     }
    ]
