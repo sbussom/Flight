@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T17:19:56Z",
- "run_started_at": "2026-12-23T17:07:50Z",
+ "generated_at": "2026-12-24T17:23:23Z",
+ "run_started_at": "2026-12-24T17:07:32Z",
  "source": "Google Flights via fast-flights (no API key)",
  "passengers": {
   "adults": 2,
@@ -124,23 +124,16 @@
   "PBI": "DJT"
  },
  "stats": {
-  "requests": 225,
-  "ok": 0,
-  "no_data": 75,
+  "requests": 240,
+  "ok": 15,
+  "no_data": 60,
   "stale": 0,
   "error": 0,
   "pairs_this_run": 75
  },
  "failed_pairs": [],
  "no_data_routes": [
-  "TPA-denver",
-  "TPA-california",
-  "TPA-cascades",
-  "TPA-maine",
-  "TPA-yellowstone",
-  "TPA-adirondacks",
   "MCO-denver",
-  "MCO-california",
   "MCO-cascades",
   "MCO-maine",
   "MCO-yellowstone",
@@ -170,22 +163,60 @@
    "group": "denver",
    "group_name": "Denver",
    "primary": "DEN",
-   "status": "no_data",
+   "status": "ok",
    "airport_statuses": {
-    "DEN": "no_data"
+    "DEN": "ok"
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:07:50Z",
-   "best": null,
-   "frontier": null,
+   "last_checked": "2026-12-24T17:07:32Z",
+   "best": {
+    "carrier_code": "F9",
+    "carrier": "Frontier",
+    "is_frontier": true,
+    "date": "2027-02-09",
+    "price_pp": 78,
+    "stops": 1,
+    "depart_time": "16:13",
+    "arrive_time": "21:20",
+    "duration_min": 427,
+    "legs": [
+     {
+      "from": "TPA",
+      "to": "ATL",
+      "dep": "16:13",
+      "flight": "F92723"
+     },
+     {
+      "from": "ATL",
+      "to": "DEN",
+      "dep": "19:38",
+      "flight": "F93599"
+     }
+    ],
+    "total": 465,
+    "total_basis": "quoted_for_party",
+    "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0RFTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD",
+    "dest": "DEN",
+    "option_status": "ok"
+   },
+   "frontier": {
+    "dest": "DEN",
+    "total": 465,
+    "price_pp": 78,
+    "date": "2027-02-09",
+    "stops": 1,
+    "pct_above_best": 0.0,
+    "competitive": true,
+    "is_best": true
+   },
    "options": [
     {
      "dest": "DEN",
      "group": "denver",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:07:50Z",
-     "last_success": "2026-12-23T17:07:50Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:07:32Z",
+     "last_success": "2026-12-24T17:07:32Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -194,7 +225,108 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "F9",
+       "carrier": "Frontier",
+       "is_frontier": true,
+       "date": "2027-02-09",
+       "price_pp": 78,
+       "stops": 1,
+       "depart_time": "16:13",
+       "arrive_time": "21:20",
+       "duration_min": 427,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "ATL",
+         "dep": "16:13",
+         "flight": "F92723"
+        },
+        {
+         "from": "ATL",
+         "to": "DEN",
+         "dep": "19:38",
+         "flight": "F93599"
+        }
+       ],
+       "total": 465,
+       "total_basis": "quoted_for_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0RFTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 149,
+       "stops": 0,
+       "depart_time": "16:08",
+       "arrive_time": "18:23",
+       "duration_min": 255,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "16:08",
+         "flight": "UA1273"
+        }
+       ],
+       "total": 894,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0RFTkIBAUgBmAEC&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 149,
+       "stops": 0,
+       "depart_time": "05:50",
+       "arrive_time": "07:55",
+       "duration_min": 245,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "05:50",
+         "flight": "WN3890"
+        }
+       ],
+       "total": 894,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0RFTkIBAUgBmAEC&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "B6",
+       "carrier": "JetBlue",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 149,
+       "stops": 1,
+       "depart_time": "16:35",
+       "arrive_time": "23:09",
+       "duration_min": 514,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "JFK",
+         "dep": "16:35",
+         "flight": "B6126"
+        },
+        {
+         "from": "JFK",
+         "to": "DEN",
+         "dep": "20:20",
+         "flight": "B697"
+        }
+       ],
+       "total": 894,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDVFBBcgUSA0RFTkIBAUgBmAEC&hl=en-US&curr=USD"
+      }
+     ]
     }
    ]
   },
@@ -203,26 +335,64 @@
    "group": "california",
    "group_name": "California",
    "primary": null,
-   "status": "no_data",
+   "status": "ok",
    "airport_statuses": {
-    "LAX": "no_data",
-    "SAN": "no_data",
-    "SFO": "no_data",
-    "OAK": "no_data",
-    "BUR": "no_data"
+    "LAX": "ok",
+    "SAN": "ok",
+    "SFO": "ok",
+    "OAK": "ok",
+    "BUR": "ok"
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:08:43Z",
-   "best": null,
-   "frontier": null,
+   "last_checked": "2026-12-24T17:08:51Z",
+   "best": {
+    "carrier_code": "F9",
+    "carrier": "Frontier",
+    "is_frontier": true,
+    "date": "2027-01-19",
+    "price_pp": 79,
+    "stops": 1,
+    "depart_time": "17:33",
+    "arrive_time": "00:03",
+    "duration_min": 570,
+    "legs": [
+     {
+      "from": "TPA",
+      "to": "DEN",
+      "dep": "17:33",
+      "flight": "F92747"
+     },
+     {
+      "from": "DEN",
+      "to": "SAN",
+      "dep": "22:29",
+      "flight": "F92421"
+     }
+    ],
+    "total": 474,
+    "total_basis": "quoted_for_party",
+    "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NBTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD",
+    "dest": "SAN",
+    "option_status": "ok"
+   },
+   "frontier": {
+    "dest": "SAN",
+    "total": 474,
+    "price_pp": 79,
+    "date": "2027-01-19",
+    "stops": 1,
+    "pct_above_best": 0.0,
+    "competitive": true,
+    "is_best": true
+   },
    "options": [
     {
      "dest": "LAX",
      "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:08:02Z",
-     "last_success": "2026-12-23T17:08:02Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:07:48Z",
+     "last_success": "2026-12-24T17:07:48Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -231,14 +401,171 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "F9",
+       "carrier": "Frontier",
+       "is_frontier": true,
+       "date": "2027-01-19",
+       "price_pp": 119,
+       "stops": 1,
+       "depart_time": "05:35",
+       "arrive_time": "11:19",
+       "duration_min": 524,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "05:35",
+         "flight": "F91113"
+        },
+        {
+         "from": "DEN",
+         "to": "LAX",
+         "dep": "09:30",
+         "flight": "F92797"
+        }
+       ],
+       "total": 714,
+       "total_basis": "quoted_for_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0xBWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 139,
+       "stops": 0,
+       "depart_time": "15:20",
+       "arrive_time": "17:56",
+       "duration_min": 336,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "LAX",
+         "dep": "15:20",
+         "flight": "UA773"
+        }
+       ],
+       "total": 834,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0xBWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 139,
+       "stops": 0,
+       "depart_time": "17:42",
+       "arrive_time": "20:14",
+       "duration_min": 332,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "LAX",
+         "dep": "17:42",
+         "flight": "DL1729"
+        }
+       ],
+       "total": 834,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0xBWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "B6",
+       "carrier": "JetBlue",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 139,
+       "stops": 1,
+       "depart_time": "11:57",
+       "arrive_time": "19:10",
+       "duration_min": 613,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "FLL",
+         "dep": "11:57",
+         "flight": "B62076"
+        },
+        {
+         "from": "FLL",
+         "to": "LAX",
+         "dep": "16:10",
+         "flight": "B6301"
+        }
+       ],
+       "total": 834,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0xBWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 149,
+       "stops": 1,
+       "depart_time": "06:30",
+       "arrive_time": "10:55",
+       "duration_min": 445,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "HOU",
+         "dep": "06:30",
+         "flight": "WN4781"
+        },
+        {
+         "from": "HOU",
+         "to": "LAX",
+         "dep": "09:10",
+         "flight": "WN3274"
+        }
+       ],
+       "total": 894,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0xBWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 149,
+       "stops": 1,
+       "depart_time": "07:00",
+       "arrive_time": "12:29",
+       "duration_min": 509,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "07:00",
+         "flight": "AA2505"
+        },
+        {
+         "from": "DFW",
+         "to": "LAX",
+         "dep": "10:53",
+         "flight": "AA2184"
+        }
+       ],
+       "total": 894,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0xBWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "SAN",
      "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:08:13Z",
-     "last_success": "2026-12-23T17:08:13Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:08:04Z",
+     "last_success": "2026-12-24T17:08:04Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -247,14 +574,143 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "F9",
+       "carrier": "Frontier",
+       "is_frontier": true,
+       "date": "2027-01-19",
+       "price_pp": 79,
+       "stops": 1,
+       "depart_time": "17:33",
+       "arrive_time": "00:03",
+       "duration_min": 570,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "17:33",
+         "flight": "F92747"
+        },
+        {
+         "from": "DEN",
+         "to": "SAN",
+         "dep": "22:29",
+         "flight": "F92421"
+        }
+       ],
+       "total": 474,
+       "total_basis": "quoted_for_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NBTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 89,
+       "stops": 0,
+       "depart_time": "16:20",
+       "arrive_time": "18:45",
+       "duration_min": 325,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SAN",
+         "dep": "16:20",
+         "flight": "WN4071"
+        }
+       ],
+       "total": 534,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NBTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 94,
+       "stops": 1,
+       "depart_time": "07:00",
+       "arrive_time": "11:42",
+       "duration_min": 462,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "IAH",
+         "dep": "07:00",
+         "flight": "UA2491"
+        },
+        {
+         "from": "IAH",
+         "to": "SAN",
+         "dep": "09:55",
+         "flight": "UA2491"
+        }
+       ],
+       "total": 564,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NBTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 99,
+       "stops": 0,
+       "depart_time": "19:41",
+       "arrive_time": "22:10",
+       "duration_min": 329,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SAN",
+         "dep": "19:41",
+         "flight": "AS1352"
+        }
+       ],
+       "total": 594,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NBTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 99,
+       "stops": 1,
+       "depart_time": "14:10",
+       "arrive_time": "19:11",
+       "duration_min": 481,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "14:10",
+         "flight": "AA695"
+        },
+        {
+         "from": "DFW",
+         "to": "SAN",
+         "dep": "17:59",
+         "flight": "AA599"
+        }
+       ],
+       "total": 594,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1NBTkIBAUgBmAEC&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "SFO",
      "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:08:23Z",
-     "last_success": "2026-12-23T17:08:23Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:08:22Z",
+     "last_success": "2026-12-24T17:08:22Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -263,14 +719,189 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "F9",
+       "carrier": "Frontier",
+       "is_frontier": true,
+       "date": "2027-01-19",
+       "price_pp": 130,
+       "stops": 1,
+       "depart_time": "05:35",
+       "arrive_time": "10:30",
+       "duration_min": 475,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "05:35",
+         "flight": "F91113"
+        },
+        {
+         "from": "DEN",
+         "to": "SFO",
+         "dep": "08:28",
+         "flight": "F91229"
+        }
+       ],
+       "total": 780,
+       "total_basis": "quoted_for_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 147,
+       "stops": 1,
+       "depart_time": "19:41",
+       "arrive_time": "08:52",
+       "duration_min": 971,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SAN",
+         "dep": "19:41",
+         "flight": "AS1352"
+        },
+        {
+         "from": "SAN",
+         "to": "SFO",
+         "dep": "07:11",
+         "flight": "AS597"
+        }
+       ],
+       "total": 882,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 158,
+       "stops": 2,
+       "depart_time": "07:00",
+       "arrive_time": "17:45",
+       "duration_min": 825,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "IAH",
+         "dep": "07:00",
+         "flight": "UA2491"
+        },
+        {
+         "from": "IAH",
+         "to": "SAN",
+         "dep": "09:55",
+         "flight": "UA2491"
+        },
+        {
+         "from": "SAN",
+         "to": "SFO",
+         "dep": "16:01",
+         "flight": "UA2117"
+        }
+       ],
+       "total": 948,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 208,
+       "stops": 1,
+       "depart_time": "14:10",
+       "arrive_time": "19:21",
+       "duration_min": 491,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "14:10",
+         "flight": "AA695"
+        },
+        {
+         "from": "DFW",
+         "to": "SFO",
+         "dep": "17:30",
+         "flight": "AA1175"
+        }
+       ],
+       "total": 1248,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 214,
+       "stops": 1,
+       "depart_time": "06:15",
+       "arrive_time": "11:15",
+       "duration_min": 480,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "STL",
+         "dep": "06:15",
+         "flight": "WN3933"
+        },
+        {
+         "from": "STL",
+         "to": "SFO",
+         "dep": "08:45",
+         "flight": "WN4690"
+        }
+       ],
+       "total": 1284,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 214,
+       "stops": 1,
+       "depart_time": "12:20",
+       "arrive_time": "17:24",
+       "duration_min": 484,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "ATL",
+         "dep": "12:20",
+         "flight": "DL1587"
+        },
+        {
+         "from": "ATL",
+         "to": "SFO",
+         "dep": "14:59",
+         "flight": "DL823"
+        }
+       ],
+       "total": 1284,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1NGT0IBAUgBmAEC&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "OAK",
      "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:08:30Z",
-     "last_success": "2026-12-23T17:08:30Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:08:39Z",
+     "last_success": "2026-12-24T17:08:39Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -279,14 +910,105 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 147,
+       "stops": 1,
+       "depart_time": "19:41",
+       "arrive_time": "09:58",
+       "duration_min": 1037,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SAN",
+         "dep": "19:41",
+         "flight": "AS1352"
+        },
+        {
+         "from": "SAN",
+         "to": "OAK",
+         "dep": "08:20",
+         "flight": "AS2281"
+        }
+       ],
+       "total": 882,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA09BS0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 188,
+       "stops": 2,
+       "depart_time": "07:00",
+       "arrive_time": "13:50",
+       "duration_min": 590,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DAL",
+         "dep": "07:00",
+         "flight": "WN3885"
+        },
+        {
+         "from": "DAL",
+         "to": "LAX",
+         "dep": "09:50",
+         "flight": "WN734"
+        },
+        {
+         "from": "LAX",
+         "to": "OAK",
+         "dep": "12:30",
+         "flight": "WN2268"
+        }
+       ],
+       "total": 1128,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA09BS0IBAUgBmAEC&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 207,
+       "stops": 1,
+       "depart_time": "07:00",
+       "arrive_time": "11:54",
+       "duration_min": 474,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SLC",
+         "dep": "07:00",
+         "flight": "DL362"
+        },
+        {
+         "from": "SLC",
+         "to": "OAK",
+         "dep": "10:45",
+         "flight": "DL4134"
+        }
+       ],
+       "total": 1242,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA09BS0IBAUgBmAEC&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "BUR",
      "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:08:43Z",
-     "last_success": "2026-12-23T17:08:43Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:08:51Z",
+     "last_success": "2026-12-24T17:08:51Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -295,7 +1017,148 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 199,
+       "stops": 1,
+       "depart_time": "10:35",
+       "arrive_time": "15:35",
+       "duration_min": 480,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "BNA",
+         "dep": "10:35",
+         "flight": "WN3872"
+        },
+        {
+         "from": "BNA",
+         "to": "BUR",
+         "dep": "12:50",
+         "flight": "WN1090"
+        }
+       ],
+       "total": 1194,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JVUkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 199,
+       "stops": 1,
+       "depart_time": "15:10",
+       "arrive_time": "20:47",
+       "duration_min": 517,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "15:10",
+         "flight": "AA487"
+        },
+        {
+         "from": "DFW",
+         "to": "BUR",
+         "dep": "19:22",
+         "flight": "AA2597"
+        }
+       ],
+       "total": 1194,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JVUkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 199,
+       "stops": 1,
+       "depart_time": "16:08",
+       "arrive_time": "20:51",
+       "duration_min": 463,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "16:08",
+         "flight": "UA1273"
+        },
+        {
+         "from": "DEN",
+         "to": "BUR",
+         "dep": "19:15",
+         "flight": "UA1918"
+        }
+       ],
+       "total": 1194,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JVUkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 199,
+       "stops": 1,
+       "depart_time": "08:20",
+       "arrive_time": "13:25",
+       "duration_min": 485,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "ATL",
+         "dep": "08:20",
+         "flight": "DL744"
+        },
+        {
+         "from": "ATL",
+         "to": "BUR",
+         "dep": "11:17",
+         "flight": "DL483"
+        }
+       ],
+       "total": 1194,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JVUkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 204,
+       "stops": 1,
+       "depart_time": "07:00",
+       "arrive_time": "18:16",
+       "duration_min": 856,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SEA",
+         "dep": "07:00",
+         "flight": "AS319"
+        },
+        {
+         "from": "SEA",
+         "to": "BUR",
+         "dep": "15:42",
+         "flight": "AS483"
+        }
+       ],
+       "total": 1224,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDVFBBcgUSA0JVUkIBAUgBmAEC&hl=en-US&curr=USD"
+      }
+     ]
     }
    ]
   },
@@ -304,23 +1167,61 @@
    "group": "cascades",
    "group_name": "Cascades",
    "primary": null,
-   "status": "no_data",
+   "status": "ok",
    "airport_statuses": {
-    "SEA": "no_data",
-    "PDX": "no_data"
+    "SEA": "ok",
+    "PDX": "ok"
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:09:00Z",
-   "best": null,
-   "frontier": null,
+   "last_checked": "2026-12-24T17:09:15Z",
+   "best": {
+    "carrier_code": "WN",
+    "carrier": "Southwest",
+    "is_frontier": false,
+    "date": "2027-01-19",
+    "price_pp": 104,
+    "stops": 1,
+    "depart_time": "05:50",
+    "arrive_time": "10:45",
+    "duration_min": 475,
+    "legs": [
+     {
+      "from": "TPA",
+      "to": "DEN",
+      "dep": "05:50",
+      "flight": "WN3890"
+     },
+     {
+      "from": "DEN",
+      "to": "PDX",
+      "dep": "08:55",
+      "flight": "WN445"
+     }
+    ],
+    "total": 624,
+    "total_basis": "per_person_x_party",
+    "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BEWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD",
+    "dest": "PDX",
+    "option_status": "ok"
+   },
+   "frontier": {
+    "dest": "PDX",
+    "total": 684,
+    "price_pp": 114,
+    "date": "2027-01-19",
+    "stops": 1,
+    "pct_above_best": 9.6,
+    "competitive": true,
+    "is_best": false
+   },
    "options": [
     {
      "dest": "SEA",
      "group": "cascades",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:08:52Z",
-     "last_success": "2026-12-23T17:08:52Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:09:02Z",
+     "last_success": "2026-12-24T17:09:02Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -329,14 +1230,171 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "F9",
+       "carrier": "Frontier",
+       "is_frontier": true,
+       "date": "2027-02-09",
+       "price_pp": 117,
+       "stops": 1,
+       "depart_time": "17:33",
+       "arrive_time": "12:18",
+       "duration_min": 1305,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "17:33",
+         "flight": "F92747"
+        },
+        {
+         "from": "DEN",
+         "to": "SEA",
+         "dep": "10:08",
+         "flight": "F9605"
+        }
+       ],
+       "total": 702,
+       "total_basis": "quoted_for_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1NFQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 154,
+       "stops": 1,
+       "depart_time": "11:38",
+       "arrive_time": "19:20",
+       "duration_min": 642,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "IAH",
+         "dep": "11:38",
+         "flight": "UA1979"
+        },
+        {
+         "from": "IAH",
+         "to": "SEA",
+         "dep": "16:20",
+         "flight": "UA1979"
+        }
+       ],
+       "total": 924,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDVFBBcgUSA1NFQUIBAUgBmAEC&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 159,
+       "stops": 1,
+       "depart_time": "05:50",
+       "arrive_time": "11:15",
+       "duration_min": 505,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "05:50",
+         "flight": "WN3890"
+        },
+        {
+         "from": "DEN",
+         "to": "SEA",
+         "dep": "09:00",
+         "flight": "WN1160"
+        }
+       ],
+       "total": 954,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1NFQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 179,
+       "stops": 0,
+       "depart_time": "07:25",
+       "arrive_time": "10:45",
+       "duration_min": 380,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SEA",
+         "dep": "07:25",
+         "flight": "DL1090"
+        }
+       ],
+       "total": 1074,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1NFQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 179,
+       "stops": 0,
+       "depart_time": "18:00",
+       "arrive_time": "21:23",
+       "duration_min": 383,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SEA",
+         "dep": "18:00",
+         "flight": "AS326"
+        }
+       ],
+       "total": 1074,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1NFQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 189,
+       "stops": 1,
+       "depart_time": "14:10",
+       "arrive_time": "19:58",
+       "duration_min": 528,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "14:10",
+         "flight": "AA695"
+        },
+        {
+         "from": "DFW",
+         "to": "SEA",
+         "dep": "17:30",
+         "flight": "AA1241"
+        }
+       ],
+       "total": 1134,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1NFQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "PDX",
      "group": "cascades",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:09:00Z",
-     "last_success": "2026-12-23T17:09:00Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:09:15Z",
+     "last_success": "2026-12-24T17:09:15Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -345,7 +1403,204 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 104,
+       "stops": 1,
+       "depart_time": "05:50",
+       "arrive_time": "10:45",
+       "duration_min": 475,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "05:50",
+         "flight": "WN3890"
+        },
+        {
+         "from": "DEN",
+         "to": "PDX",
+         "dep": "08:55",
+         "flight": "WN445"
+        }
+       ],
+       "total": 624,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BEWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 104,
+       "stops": 1,
+       "depart_time": "16:20",
+       "arrive_time": "22:02",
+       "duration_min": 522,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "ATL",
+         "dep": "16:20",
+         "flight": "DL1167"
+        },
+        {
+         "from": "ATL",
+         "to": "PDX",
+         "dep": "19:36",
+         "flight": "DL691"
+        }
+       ],
+       "total": 624,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BEWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 104,
+       "stops": 1,
+       "depart_time": "07:00",
+       "arrive_time": "12:19",
+       "duration_min": 499,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "07:00",
+         "flight": "AA2505"
+        },
+        {
+         "from": "DFW",
+         "to": "PDX",
+         "dep": "10:00",
+         "flight": "AA2655"
+        }
+       ],
+       "total": 624,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1BEWEIBAUgBmAEC&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "F9",
+       "carrier": "Frontier",
+       "is_frontier": true,
+       "date": "2027-01-19",
+       "price_pp": 114,
+       "stops": 1,
+       "depart_time": "05:35",
+       "arrive_time": "12:34",
+       "duration_min": 599,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "05:35",
+         "flight": "F91113"
+        },
+        {
+         "from": "DEN",
+         "to": "PDX",
+         "dep": "10:35",
+         "flight": "F92553"
+        }
+       ],
+       "total": 684,
+       "total_basis": "quoted_for_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BEWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 144,
+       "stops": 1,
+       "depart_time": "08:05",
+       "arrive_time": "14:36",
+       "duration_min": 571,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SFO",
+         "dep": "08:05",
+         "flight": "UA1225"
+        },
+        {
+         "from": "SFO",
+         "to": "PDX",
+         "dep": "12:45",
+         "flight": "UA1402"
+        }
+       ],
+       "total": 864,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BEWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 167,
+       "stops": 1,
+       "depart_time": "19:41",
+       "arrive_time": "09:45",
+       "duration_min": 1024,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SAN",
+         "dep": "19:41",
+         "flight": "AS1352"
+        },
+        {
+         "from": "SAN",
+         "to": "PDX",
+         "dep": "07:00",
+         "flight": "AS399"
+        }
+       ],
+       "total": 1002,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BEWEIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "multi",
+       "carrier": "American + Alaska",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 294,
+       "stops": 1,
+       "depart_time": "15:10",
+       "arrive_time": "20:48",
+       "duration_min": 518,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "15:10",
+         "flight": "AA487"
+        },
+        {
+         "from": "DFW",
+         "to": "PDX",
+         "dep": "18:32",
+         "flight": "AS1740"
+        }
+       ],
+       "total": 1764,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1BEWEIBAUgBmAEC&hl=en-US&curr=USD"
+      }
+     ]
     }
    ]
   },
@@ -354,23 +1609,52 @@
    "group": "maine",
    "group_name": "Maine",
    "primary": null,
-   "status": "no_data",
+   "status": "ok",
    "airport_statuses": {
-    "PWM": "no_data",
-    "BGR": "no_data"
+    "PWM": "ok",
+    "BGR": "ok"
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:09:28Z",
-   "best": null,
+   "last_checked": "2026-12-24T17:09:47Z",
+   "best": {
+    "carrier_code": "WN",
+    "carrier": "Southwest",
+    "is_frontier": false,
+    "date": "2027-01-19",
+    "price_pp": 129,
+    "stops": 1,
+    "depart_time": "06:55",
+    "arrive_time": "12:15",
+    "duration_min": 320,
+    "legs": [
+     {
+      "from": "TPA",
+      "to": "BWI",
+      "dep": "06:55",
+      "flight": "WN3878"
+     },
+     {
+      "from": "BWI",
+      "to": "PWM",
+      "dep": "10:45",
+      "flight": "WN4132"
+     }
+    ],
+    "total": 774,
+    "total_basis": "per_person_x_party",
+    "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BXTUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD",
+    "dest": "PWM",
+    "option_status": "ok"
+   },
    "frontier": null,
    "options": [
     {
      "dest": "PWM",
      "group": "maine",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:09:15Z",
-     "last_success": "2026-12-23T17:09:15Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:09:36Z",
+     "last_success": "2026-12-24T17:09:36Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -379,14 +1663,127 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 129,
+       "stops": 1,
+       "depart_time": "06:55",
+       "arrive_time": "12:15",
+       "duration_min": 320,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "BWI",
+         "dep": "06:55",
+         "flight": "WN3878"
+        },
+        {
+         "from": "BWI",
+         "to": "PWM",
+         "dep": "10:45",
+         "flight": "WN4132"
+        }
+       ],
+       "total": 774,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BXTUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 129,
+       "stops": 1,
+       "depart_time": "06:00",
+       "arrive_time": "12:05",
+       "duration_min": 365,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DTW",
+         "dep": "06:00",
+         "flight": "DL2884"
+        },
+        {
+         "from": "DTW",
+         "to": "PWM",
+         "dep": "10:00",
+         "flight": "DL4997"
+        }
+       ],
+       "total": 774,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BXTUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 129,
+       "stops": 1,
+       "depart_time": "09:00",
+       "arrive_time": "14:33",
+       "duration_min": 333,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "IAD",
+         "dep": "09:00",
+         "flight": "UA2331"
+        },
+        {
+         "from": "IAD",
+         "to": "PWM",
+         "dep": "12:45",
+         "flight": "UA3662"
+        }
+       ],
+       "total": 774,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA1BXTUIBAUgBmAEC&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 140,
+       "stops": 1,
+       "depart_time": "13:56",
+       "arrive_time": "21:33",
+       "duration_min": 457,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "CLT",
+         "dep": "13:56",
+         "flight": "AA980"
+        },
+        {
+         "from": "CLT",
+         "to": "PWM",
+         "dep": "19:20",
+         "flight": "AA2330"
+        }
+       ],
+       "total": 840,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA1BXTUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "BGR",
      "group": "maine",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:09:28Z",
-     "last_success": "2026-12-23T17:09:28Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:09:47Z",
+     "last_success": "2026-12-24T17:09:47Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -395,7 +1792,110 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 281,
+       "stops": 3,
+       "depart_time": "06:00",
+       "arrive_time": "22:58",
+       "duration_min": 1018,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "CLT",
+         "dep": "06:00",
+         "flight": "AA2020"
+        },
+        {
+         "from": "CLT",
+         "to": "RDU",
+         "dep": "08:30",
+         "flight": "AA1897"
+        },
+        {
+         "from": "RDU",
+         "to": "PHL",
+         "dep": "18:54",
+         "flight": "AA4630"
+        },
+        {
+         "from": "PHL",
+         "to": "BGR",
+         "dep": "21:15",
+         "flight": "AA5891"
+        }
+       ],
+       "total": 1686,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JHUkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 369,
+       "stops": 2,
+       "depart_time": "09:00",
+       "arrive_time": "10:44",
+       "duration_min": 1544,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "IAD",
+         "dep": "09:00",
+         "flight": "UA2331"
+        },
+        {
+         "from": "IAD",
+         "to": "LGA",
+         "dep": "12:35",
+         "flight": "UA6175"
+        },
+        {
+         "from": "EWR",
+         "to": "BGR",
+         "dep": "08:57",
+         "flight": "UA3423"
+        }
+       ],
+       "total": 2214,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0JHUkIBAUgBmAEC&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 396,
+       "stops": 1,
+       "depart_time": "17:30",
+       "arrive_time": "23:31",
+       "duration_min": 361,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "LGA",
+         "dep": "17:30",
+         "flight": "DL2454"
+        },
+        {
+         "from": "LGA",
+         "to": "BGR",
+         "dep": "21:59",
+         "flight": "DL5396"
+        }
+       ],
+       "total": 2376,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JHUkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      }
+     ]
     }
    ]
   },
@@ -404,24 +1904,53 @@
    "group": "yellowstone",
    "group_name": "Yellowstone",
    "primary": "JAC",
-   "status": "no_data",
+   "status": "ok",
    "airport_statuses": {
-    "JAC": "no_data",
-    "BZN": "no_data",
-    "IDA": "no_data"
+    "JAC": "ok",
+    "BZN": "ok",
+    "IDA": "ok"
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:09:55Z",
-   "best": null,
+   "last_checked": "2026-12-24T17:10:28Z",
+   "best": {
+    "carrier_code": "AA",
+    "carrier": "American",
+    "is_frontier": false,
+    "date": "2027-03-09",
+    "price_pp": 190,
+    "stops": 1,
+    "depart_time": "07:19",
+    "arrive_time": "13:39",
+    "duration_min": 500,
+    "legs": [
+     {
+      "from": "TPA",
+      "to": "ORD",
+      "dep": "07:19",
+      "flight": "AA1510"
+     },
+     {
+      "from": "ORD",
+      "to": "JAC",
+      "dep": "11:10",
+      "flight": "AA1797"
+     }
+    ],
+    "total": 1140,
+    "total_basis": "per_person_x_party",
+    "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDVFBBcgUSA0pBQ0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD",
+    "dest": "JAC",
+    "option_status": "ok"
+   },
    "frontier": null,
    "options": [
     {
      "dest": "JAC",
      "group": "yellowstone",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:09:39Z",
-     "last_success": "2026-12-23T17:09:39Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:10:04Z",
+     "last_success": "2026-12-24T17:10:04Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -430,14 +1959,127 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 190,
+       "stops": 1,
+       "depart_time": "07:19",
+       "arrive_time": "13:39",
+       "duration_min": 500,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "ORD",
+         "dep": "07:19",
+         "flight": "AA1510"
+        },
+        {
+         "from": "ORD",
+         "to": "JAC",
+         "dep": "11:10",
+         "flight": "AA1797"
+        }
+       ],
+       "total": 1140,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDVFBBcgUSA0pBQ0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 190,
+       "stops": 1,
+       "depart_time": "07:00",
+       "arrive_time": "12:14",
+       "duration_min": 434,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SLC",
+         "dep": "07:00",
+         "flight": "DL362"
+        },
+        {
+         "from": "SLC",
+         "to": "JAC",
+         "dep": "11:00",
+         "flight": "DL2282"
+        }
+       ],
+       "total": 1140,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0pBQ0IBAUgBmAEC&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 190,
+       "stops": 1,
+       "depart_time": "08:02",
+       "arrive_time": "13:24",
+       "duration_min": 442,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "08:02",
+         "flight": "UA1703"
+        },
+        {
+         "from": "DEN",
+         "to": "JAC",
+         "dep": "11:45",
+         "flight": "UA2193"
+        }
+       ],
+       "total": 1140,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0pBQ0IBAUgBmAEC&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 344,
+       "stops": 1,
+       "depart_time": "19:41",
+       "arrive_time": "11:47",
+       "duration_min": 2526,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SAN",
+         "dep": "19:41",
+         "flight": "AS1352"
+        },
+        {
+         "from": "SAN",
+         "to": "JAC",
+         "dep": "08:00",
+         "flight": "AS3069"
+        }
+       ],
+       "total": 2064,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0pBQ0IBAUgBmAEC&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "BZN",
      "group": "yellowstone",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:09:46Z",
-     "last_success": "2026-12-23T17:09:46Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:10:16Z",
+     "last_success": "2026-12-24T17:10:16Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -446,14 +2088,155 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 209,
+       "stops": 1,
+       "depart_time": "05:50",
+       "arrive_time": "10:50",
+       "duration_min": 420,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "05:50",
+         "flight": "WN3890"
+        },
+        {
+         "from": "DEN",
+         "to": "BZN",
+         "dep": "08:55",
+         "flight": "WN2571"
+        }
+       ],
+       "total": 1254,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JaTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 209,
+       "stops": 1,
+       "depart_time": "09:09",
+       "arrive_time": "14:53",
+       "duration_min": 464,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "09:09",
+         "flight": "AA1514"
+        },
+        {
+         "from": "DFW",
+         "to": "BZN",
+         "dep": "12:28",
+         "flight": "AA363"
+        }
+       ],
+       "total": 1254,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JaTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 209,
+       "stops": 1,
+       "depart_time": "16:08",
+       "arrive_time": "21:36",
+       "duration_min": 448,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "16:08",
+         "flight": "UA1273"
+        },
+        {
+         "from": "DEN",
+         "to": "BZN",
+         "dep": "19:40",
+         "flight": "UA1347"
+        }
+       ],
+       "total": 1254,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JaTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 209,
+       "stops": 1,
+       "depart_time": "08:20",
+       "arrive_time": "13:37",
+       "duration_min": 437,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "ATL",
+         "dep": "08:20",
+         "flight": "DL744"
+        },
+        {
+         "from": "ATL",
+         "to": "BZN",
+         "dep": "11:18",
+         "flight": "DL406"
+        }
+       ],
+       "total": 1254,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0JaTkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 210,
+       "stops": 1,
+       "depart_time": "07:00",
+       "arrive_time": "14:12",
+       "duration_min": 552,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SEA",
+         "dep": "07:00",
+         "flight": "AS319"
+        },
+        {
+         "from": "SEA",
+         "to": "BZN",
+         "dep": "11:31",
+         "flight": "AS2343"
+        }
+       ],
+       "total": 1260,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDVFBBcgUSA0JaTkIBAUgBmAEC&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "IDA",
      "group": "yellowstone",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:09:55Z",
-     "last_success": "2026-12-23T17:09:55Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:10:28Z",
+     "last_success": "2026-12-24T17:10:28Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -462,7 +2245,126 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 210,
+       "stops": 1,
+       "depart_time": "06:00",
+       "arrive_time": "13:12",
+       "duration_min": 552,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DFW",
+         "dep": "06:00",
+         "flight": "AA3060"
+        },
+        {
+         "from": "DFW",
+         "to": "IDA",
+         "dep": "10:50",
+         "flight": "AA6434"
+        }
+       ],
+       "total": 1260,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0lEQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 210,
+       "stops": 1,
+       "depart_time": "08:02",
+       "arrive_time": "13:28",
+       "duration_min": 446,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "DEN",
+         "dep": "08:02",
+         "flight": "UA1703"
+        },
+        {
+         "from": "DEN",
+         "to": "IDA",
+         "dep": "11:45",
+         "flight": "UA2814"
+        }
+       ],
+       "total": 1260,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0lEQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 210,
+       "stops": 1,
+       "depart_time": "07:00",
+       "arrive_time": "12:24",
+       "duration_min": 444,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SLC",
+         "dep": "07:00",
+         "flight": "DL362"
+        },
+        {
+         "from": "SLC",
+         "to": "IDA",
+         "dep": "11:05",
+         "flight": "DL3765"
+        }
+       ],
+       "total": 1260,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0lEQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-01-19",
+       "price_pp": 275,
+       "stops": 2,
+       "depart_time": "19:41",
+       "arrive_time": "13:19",
+       "duration_min": 1178,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "SAN",
+         "dep": "19:41",
+         "flight": "AS1352"
+        },
+        {
+         "from": "SAN",
+         "to": "PDX",
+         "dep": "07:00",
+         "flight": "AS399"
+        },
+        {
+         "from": "PDX",
+         "to": "IDA",
+         "dep": "10:30",
+         "flight": "AS3452"
+        }
+       ],
+       "total": 1650,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTlqBRIDVFBBcgUSA0lEQUIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      }
+     ]
     }
    ]
   },
@@ -471,23 +2373,52 @@
    "group": "adirondacks",
    "group_name": "Adirondacks",
    "primary": "ALB",
-   "status": "no_data",
+   "status": "ok",
    "airport_statuses": {
-    "ALB": "no_data",
+    "ALB": "ok",
     "SYR": "no_data"
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:10:20Z",
-   "best": null,
+   "last_checked": "2026-12-24T17:10:55Z",
+   "best": {
+    "carrier_code": "MX",
+    "carrier": "Breeze",
+    "is_frontier": false,
+    "date": "2027-02-09",
+    "price_pp": 133,
+    "stops": 1,
+    "depart_time": "08:00",
+    "arrive_time": "13:57",
+    "duration_min": 357,
+    "legs": [
+     {
+      "from": "TPA",
+      "to": "RDU",
+      "dep": "08:00",
+      "flight": "MX766"
+     },
+     {
+      "from": "RDU",
+      "to": "ALB",
+      "dep": "12:10",
+      "flight": "MX1432"
+     }
+    ],
+    "total": 798,
+    "total_basis": "per_person_x_party",
+    "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0FMQkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD",
+    "dest": "ALB",
+    "option_status": "ok"
+   },
    "frontier": null,
    "options": [
     {
      "dest": "ALB",
      "group": "adirondacks",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:10:08Z",
-     "last_success": "2026-12-23T17:10:08Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:10:39Z",
+     "last_success": "2026-12-24T17:10:39Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -496,14 +2427,149 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "MX",
+       "carrier": "Breeze",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 133,
+       "stops": 1,
+       "depart_time": "08:00",
+       "arrive_time": "13:57",
+       "duration_min": 357,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "RDU",
+         "dep": "08:00",
+         "flight": "MX766"
+        },
+        {
+         "from": "RDU",
+         "to": "ALB",
+         "dep": "12:10",
+         "flight": "MX1432"
+        }
+       ],
+       "total": 798,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0FMQkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 149,
+       "stops": 0,
+       "depart_time": "17:25",
+       "arrive_time": "20:30",
+       "duration_min": 185,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "ALB",
+         "dep": "17:25",
+         "flight": "WN3862"
+        }
+       ],
+       "total": 894,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0FMQkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 159,
+       "stops": 1,
+       "depart_time": "08:00",
+       "arrive_time": "12:17",
+       "duration_min": 257,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "CLT",
+         "dep": "08:00",
+         "flight": "AA430"
+        },
+        {
+         "from": "CLT",
+         "to": "ALB",
+         "dep": "10:22",
+         "flight": "AA2663"
+        }
+       ],
+       "total": 954,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0FMQkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 159,
+       "stops": 1,
+       "depart_time": "13:20",
+       "arrive_time": "18:04",
+       "duration_min": 284,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "ATL",
+         "dep": "13:20",
+         "flight": "DL1099"
+        },
+        {
+         "from": "ATL",
+         "to": "ALB",
+         "dep": "15:53",
+         "flight": "DL3073"
+        }
+       ],
+       "total": 954,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0FMQkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-02-09",
+       "price_pp": 159,
+       "stops": 1,
+       "depart_time": "09:00",
+       "arrive_time": "14:09",
+       "duration_min": 309,
+       "legs": [
+        {
+         "from": "TPA",
+         "to": "IAD",
+         "dep": "09:00",
+         "flight": "UA2331"
+        },
+        {
+         "from": "IAD",
+         "to": "ALB",
+         "dep": "12:35",
+         "flight": "UA4317"
+        }
+       ],
+       "total": 954,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDlqBRIDVFBBcgUSA0FMQkIGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "SYR",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:10:20Z",
-     "last_success": "2026-12-23T17:10:20Z",
+     "last_checked": "2026-12-24T17:10:55Z",
+     "last_success": "2026-12-24T17:10:55Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -527,7 +2593,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:10:34Z",
+   "last_checked": "2026-12-24T17:11:13Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -535,8 +2601,8 @@
      "dest": "DEN",
      "group": "denver",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:10:34Z",
-     "last_success": "2026-12-23T17:10:34Z",
+     "last_checked": "2026-12-24T17:11:13Z",
+     "last_success": "2026-12-24T17:11:13Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -554,26 +2620,64 @@
    "group": "california",
    "group_name": "California",
    "primary": null,
-   "status": "no_data",
+   "status": "ok",
    "airport_statuses": {
     "LAX": "no_data",
     "SAN": "no_data",
-    "SFO": "no_data",
+    "SFO": "ok",
     "OAK": "no_data",
     "BUR": "no_data"
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:11:20Z",
-   "best": null,
-   "frontier": null,
+   "last_checked": "2026-12-24T17:12:57Z",
+   "best": {
+    "carrier_code": "F9",
+    "carrier": "Frontier",
+    "is_frontier": true,
+    "date": "2027-03-09",
+    "price_pp": 118,
+    "stops": 1,
+    "depart_time": "16:21",
+    "arrive_time": "22:34",
+    "duration_min": 553,
+    "legs": [
+     {
+      "from": "MCO",
+      "to": "DFW",
+      "dep": "16:21",
+      "flight": "F91481"
+     },
+     {
+      "from": "DFW",
+      "to": "SFO",
+      "dep": "20:15",
+      "flight": "F92929"
+     }
+    ],
+    "total": 708,
+    "total_basis": "per_person_x_party",
+    "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDTUNPcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD",
+    "dest": "SFO",
+    "option_status": "ok"
+   },
+   "frontier": {
+    "dest": "SFO",
+    "total": 708,
+    "price_pp": 118,
+    "date": "2027-03-09",
+    "stops": 1,
+    "pct_above_best": 0.0,
+    "competitive": true,
+    "is_best": true
+   },
    "options": [
     {
      "dest": "LAX",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:10:46Z",
-     "last_success": "2026-12-23T17:10:46Z",
+     "last_checked": "2026-12-24T17:11:30Z",
+     "last_success": "2026-12-24T17:11:30Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -588,8 +2692,8 @@
      "dest": "SAN",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:10:54Z",
-     "last_success": "2026-12-23T17:10:54Z",
+     "last_checked": "2026-12-24T17:11:42Z",
+     "last_success": "2026-12-24T17:11:42Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -603,9 +2707,9 @@
     {
      "dest": "SFO",
      "group": "california",
-     "status": "no_data",
-     "last_checked": "2026-12-23T17:11:01Z",
-     "last_success": "2026-12-23T17:11:01Z",
+     "status": "ok",
+     "last_checked": "2026-12-24T17:11:56Z",
+     "last_success": "2026-12-24T17:11:56Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -614,21 +2718,185 @@
      "source": "google_flights (fast-flights)",
      "errors": [],
      "notes": [],
-     "fares": []
+     "fares": [
+      {
+       "carrier_code": "F9",
+       "carrier": "Frontier",
+       "is_frontier": true,
+       "date": "2027-03-09",
+       "price_pp": 118,
+       "stops": 1,
+       "depart_time": "16:21",
+       "arrive_time": "22:34",
+       "duration_min": 553,
+       "legs": [
+        {
+         "from": "MCO",
+         "to": "DFW",
+         "dep": "16:21",
+         "flight": "F91481"
+        },
+        {
+         "from": "DFW",
+         "to": "SFO",
+         "dep": "20:15",
+         "flight": "F92929"
+        }
+       ],
+       "total": 708,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDTUNPcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AS",
+       "carrier": "Alaska",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 169,
+       "stops": 1,
+       "depart_time": "09:00",
+       "arrive_time": "16:05",
+       "duration_min": 605,
+       "legs": [
+        {
+         "from": "MCO",
+         "to": "SEA",
+         "dep": "09:00",
+         "flight": "AS309"
+        },
+        {
+         "from": "SEA",
+         "to": "SFO",
+         "dep": "13:51",
+         "flight": "AS1379"
+        }
+       ],
+       "total": 1014,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDTUNPcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "WN",
+       "carrier": "Southwest",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 169,
+       "stops": 1,
+       "depart_time": "06:05",
+       "arrive_time": "11:15",
+       "duration_min": 490,
+       "legs": [
+        {
+         "from": "MCO",
+         "to": "STL",
+         "dep": "06:05",
+         "flight": "WN2609"
+        },
+        {
+         "from": "STL",
+         "to": "SFO",
+         "dep": "08:45",
+         "flight": "WN4690"
+        }
+       ],
+       "total": 1014,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDTUNPcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "DL",
+       "carrier": "Delta",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 169,
+       "stops": 1,
+       "depart_time": "06:00",
+       "arrive_time": "11:05",
+       "duration_min": 485,
+       "legs": [
+        {
+         "from": "MCO",
+         "to": "LAX",
+         "dep": "06:00",
+         "flight": "DL484"
+        },
+        {
+         "from": "LAX",
+         "to": "SFO",
+         "dep": "09:33",
+         "flight": "DL1715"
+        }
+       ],
+       "total": 1014,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDTUNPcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "AA",
+       "carrier": "American",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 189,
+       "stops": 1,
+       "depart_time": "09:10",
+       "arrive_time": "14:57",
+       "duration_min": 527,
+       "legs": [
+        {
+         "from": "MCO",
+         "to": "CLT",
+         "dep": "09:10",
+         "flight": "AA1411"
+        },
+        {
+         "from": "CLT",
+         "to": "SFO",
+         "dep": "12:10",
+         "flight": "AA2105"
+        }
+       ],
+       "total": 1134,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDTUNPcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      },
+      {
+       "carrier_code": "UA",
+       "carrier": "United",
+       "is_frontier": false,
+       "date": "2027-03-09",
+       "price_pp": 240,
+       "stops": 0,
+       "depart_time": "07:05",
+       "arrive_time": "10:26",
+       "duration_min": 381,
+       "legs": [
+        {
+         "from": "MCO",
+         "to": "SFO",
+         "dep": "07:05",
+         "flight": "UA1882"
+        }
+       ],
+       "total": 1440,
+       "total_basis": "per_person_x_party",
+       "search_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDlqBRIDTUNPcgUSA1NGT0IGAQECAgICSAGYAQI=&hl=en-US&curr=USD"
+      }
+     ]
     },
     {
      "dest": "OAK",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:11:13Z",
-     "last_success": "2026-12-23T17:11:13Z",
+     "last_checked": "2026-12-24T17:12:25Z",
+     "last_success": "2026-12-24T17:12:25Z",
      "dates_searched": [
-      "2027-01-19",
       "2027-02-09",
       "2027-03-09"
      ],
      "source": "google_flights (fast-flights)",
-     "errors": [],
+     "errors": [
+      "2027-01-19: Google Flights page not parseable (no results script)"
+     ],
      "notes": [],
      "fares": []
     },
@@ -636,8 +2904,8 @@
      "dest": "BUR",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:11:20Z",
-     "last_success": "2026-12-23T17:11:20Z",
+     "last_checked": "2026-12-24T17:12:57Z",
+     "last_success": "2026-12-24T17:12:57Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -662,7 +2930,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:11:35Z",
+   "last_checked": "2026-12-24T17:13:43Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -670,15 +2938,16 @@
      "dest": "SEA",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:11:28Z",
-     "last_success": "2026-12-23T17:11:28Z",
+     "last_checked": "2026-12-24T17:13:11Z",
+     "last_success": "2026-12-24T17:13:11Z",
      "dates_searched": [
       "2027-01-19",
-      "2027-02-09",
-      "2027-03-09"
+      "2027-02-09"
      ],
      "source": "google_flights (fast-flights)",
-     "errors": [],
+     "errors": [
+      "2027-03-09: Google Flights page not parseable (captcha/unusual-traffic page)"
+     ],
      "notes": [],
      "fares": []
     },
@@ -686,8 +2955,8 @@
      "dest": "PDX",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:11:35Z",
-     "last_success": "2026-12-23T17:11:35Z",
+     "last_checked": "2026-12-24T17:13:43Z",
+     "last_success": "2026-12-24T17:13:43Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -712,7 +2981,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:12:01Z",
+   "last_checked": "2026-12-24T17:14:03Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -720,8 +2989,8 @@
      "dest": "PWM",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:11:49Z",
-     "last_success": "2026-12-23T17:11:49Z",
+     "last_checked": "2026-12-24T17:13:50Z",
+     "last_success": "2026-12-24T17:13:50Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -736,8 +3005,8 @@
      "dest": "BGR",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:12:01Z",
-     "last_success": "2026-12-23T17:12:01Z",
+     "last_checked": "2026-12-24T17:14:03Z",
+     "last_success": "2026-12-24T17:14:03Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -763,7 +3032,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:12:28Z",
+   "last_checked": "2026-12-24T17:14:40Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -771,8 +3040,8 @@
      "dest": "JAC",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:12:08Z",
-     "last_success": "2026-12-23T17:12:08Z",
+     "last_checked": "2026-12-24T17:14:15Z",
+     "last_success": "2026-12-24T17:14:15Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -787,8 +3056,8 @@
      "dest": "BZN",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:12:20Z",
-     "last_success": "2026-12-23T17:12:20Z",
+     "last_checked": "2026-12-24T17:14:29Z",
+     "last_success": "2026-12-24T17:14:29Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -803,8 +3072,8 @@
      "dest": "IDA",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:12:28Z",
-     "last_success": "2026-12-23T17:12:28Z",
+     "last_checked": "2026-12-24T17:14:40Z",
+     "last_success": "2026-12-24T17:14:40Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -829,7 +3098,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:12:44Z",
+   "last_checked": "2026-12-24T17:15:06Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -837,8 +3106,8 @@
      "dest": "ALB",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:12:36Z",
-     "last_success": "2026-12-23T17:12:36Z",
+     "last_checked": "2026-12-24T17:14:57Z",
+     "last_success": "2026-12-24T17:14:57Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -853,8 +3122,8 @@
      "dest": "SYR",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:12:44Z",
-     "last_success": "2026-12-23T17:12:44Z",
+     "last_checked": "2026-12-24T17:15:06Z",
+     "last_success": "2026-12-24T17:15:06Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -878,7 +3147,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:12:50Z",
+   "last_checked": "2026-12-24T17:15:19Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -886,8 +3155,8 @@
      "dest": "DEN",
      "group": "denver",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:12:50Z",
-     "last_success": "2026-12-23T17:12:50Z",
+     "last_checked": "2026-12-24T17:15:19Z",
+     "last_success": "2026-12-24T17:15:19Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -915,7 +3184,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:13:43Z",
+   "last_checked": "2026-12-24T17:16:09Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -923,8 +3192,8 @@
      "dest": "LAX",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:13:01Z",
-     "last_success": "2026-12-23T17:13:01Z",
+     "last_checked": "2026-12-24T17:15:30Z",
+     "last_success": "2026-12-24T17:15:30Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -939,8 +3208,8 @@
      "dest": "SAN",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:13:18Z",
-     "last_success": "2026-12-23T17:13:18Z",
+     "last_checked": "2026-12-24T17:15:40Z",
+     "last_success": "2026-12-24T17:15:40Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -955,8 +3224,8 @@
      "dest": "SFO",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:13:27Z",
-     "last_success": "2026-12-23T17:13:27Z",
+     "last_checked": "2026-12-24T17:15:49Z",
+     "last_success": "2026-12-24T17:15:49Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -971,8 +3240,8 @@
      "dest": "OAK",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:13:35Z",
-     "last_success": "2026-12-23T17:13:35Z",
+     "last_checked": "2026-12-24T17:16:02Z",
+     "last_success": "2026-12-24T17:16:02Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -987,8 +3256,8 @@
      "dest": "BUR",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:13:43Z",
-     "last_success": "2026-12-23T17:13:43Z",
+     "last_checked": "2026-12-24T17:16:09Z",
+     "last_success": "2026-12-24T17:16:09Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1013,7 +3282,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:13:59Z",
+   "last_checked": "2026-12-24T17:16:35Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1021,8 +3290,8 @@
      "dest": "SEA",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:13:51Z",
-     "last_success": "2026-12-23T17:13:51Z",
+     "last_checked": "2026-12-24T17:16:22Z",
+     "last_success": "2026-12-24T17:16:22Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1037,8 +3306,8 @@
      "dest": "PDX",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:13:59Z",
-     "last_success": "2026-12-23T17:13:59Z",
+     "last_checked": "2026-12-24T17:16:35Z",
+     "last_success": "2026-12-24T17:16:35Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1063,7 +3332,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:14:15Z",
+   "last_checked": "2026-12-24T17:16:51Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1071,8 +3340,8 @@
      "dest": "PWM",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:14:07Z",
-     "last_success": "2026-12-23T17:14:07Z",
+     "last_checked": "2026-12-24T17:16:42Z",
+     "last_success": "2026-12-24T17:16:42Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1087,8 +3356,8 @@
      "dest": "BGR",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:14:15Z",
-     "last_success": "2026-12-23T17:14:15Z",
+     "last_checked": "2026-12-24T17:16:51Z",
+     "last_success": "2026-12-24T17:16:51Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1114,7 +3383,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:14:40Z",
+   "last_checked": "2026-12-24T17:17:16Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1122,8 +3391,8 @@
      "dest": "JAC",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:14:23Z",
-     "last_success": "2026-12-23T17:14:23Z",
+     "last_checked": "2026-12-24T17:17:00Z",
+     "last_success": "2026-12-24T17:17:00Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1138,8 +3407,8 @@
      "dest": "BZN",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:14:31Z",
-     "last_success": "2026-12-23T17:14:31Z",
+     "last_checked": "2026-12-24T17:17:07Z",
+     "last_success": "2026-12-24T17:17:07Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1154,8 +3423,8 @@
      "dest": "IDA",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:14:40Z",
-     "last_success": "2026-12-23T17:14:40Z",
+     "last_checked": "2026-12-24T17:17:16Z",
+     "last_success": "2026-12-24T17:17:16Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1180,7 +3449,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:14:55Z",
+   "last_checked": "2026-12-24T17:17:40Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1188,8 +3457,8 @@
      "dest": "ALB",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:14:46Z",
-     "last_success": "2026-12-23T17:14:46Z",
+     "last_checked": "2026-12-24T17:17:34Z",
+     "last_success": "2026-12-24T17:17:34Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1204,8 +3473,8 @@
      "dest": "SYR",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:14:55Z",
-     "last_success": "2026-12-23T17:14:55Z",
+     "last_checked": "2026-12-24T17:17:40Z",
+     "last_success": "2026-12-24T17:17:40Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1229,7 +3498,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:15:03Z",
+   "last_checked": "2026-12-24T17:17:54Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1237,8 +3506,8 @@
      "dest": "DEN",
      "group": "denver",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:15:03Z",
-     "last_success": "2026-12-23T17:15:03Z",
+     "last_checked": "2026-12-24T17:17:54Z",
+     "last_success": "2026-12-24T17:17:54Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1267,7 +3536,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:16:07Z",
+   "last_checked": "2026-12-24T17:18:37Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1275,8 +3544,8 @@
      "dest": "LAX",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:15:12Z",
-     "last_success": "2026-12-23T17:15:12Z",
+     "last_checked": "2026-12-24T17:18:03Z",
+     "last_success": "2026-12-24T17:18:03Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1292,8 +3561,8 @@
      "dest": "SAN",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:15:31Z",
-     "last_success": "2026-12-23T17:15:31Z",
+     "last_checked": "2026-12-24T17:18:10Z",
+     "last_success": "2026-12-24T17:18:10Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1309,8 +3578,8 @@
      "dest": "SFO",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:15:40Z",
-     "last_success": "2026-12-23T17:15:40Z",
+     "last_checked": "2026-12-24T17:18:19Z",
+     "last_success": "2026-12-24T17:18:19Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1326,8 +3595,8 @@
      "dest": "OAK",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:15:48Z",
-     "last_success": "2026-12-23T17:15:48Z",
+     "last_checked": "2026-12-24T17:18:30Z",
+     "last_success": "2026-12-24T17:18:30Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1343,8 +3612,8 @@
      "dest": "BUR",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:16:07Z",
-     "last_success": "2026-12-23T17:16:07Z",
+     "last_checked": "2026-12-24T17:18:37Z",
+     "last_success": "2026-12-24T17:18:37Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1370,7 +3639,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:16:27Z",
+   "last_checked": "2026-12-24T17:18:56Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1378,8 +3647,8 @@
      "dest": "SEA",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:16:20Z",
-     "last_success": "2026-12-23T17:16:20Z",
+     "last_checked": "2026-12-24T17:18:48Z",
+     "last_success": "2026-12-24T17:18:48Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1395,8 +3664,8 @@
      "dest": "PDX",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:16:27Z",
-     "last_success": "2026-12-23T17:16:27Z",
+     "last_checked": "2026-12-24T17:18:56Z",
+     "last_success": "2026-12-24T17:18:56Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1422,7 +3691,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:16:47Z",
+   "last_checked": "2026-12-24T17:19:24Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1430,8 +3699,8 @@
      "dest": "PWM",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:16:39Z",
-     "last_success": "2026-12-23T17:16:39Z",
+     "last_checked": "2026-12-24T17:19:09Z",
+     "last_success": "2026-12-24T17:19:09Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1447,8 +3716,8 @@
      "dest": "BGR",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:16:47Z",
-     "last_success": "2026-12-23T17:16:47Z",
+     "last_checked": "2026-12-24T17:19:24Z",
+     "last_success": "2026-12-24T17:19:24Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1475,7 +3744,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:17:10Z",
+   "last_checked": "2026-12-24T17:20:00Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1483,8 +3752,8 @@
      "dest": "JAC",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:16:55Z",
-     "last_success": "2026-12-23T17:16:55Z",
+     "last_checked": "2026-12-24T17:19:33Z",
+     "last_success": "2026-12-24T17:19:33Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1500,8 +3769,8 @@
      "dest": "BZN",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:17:03Z",
-     "last_success": "2026-12-23T17:17:03Z",
+     "last_checked": "2026-12-24T17:19:48Z",
+     "last_success": "2026-12-24T17:19:48Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1517,8 +3786,8 @@
      "dest": "IDA",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:17:10Z",
-     "last_success": "2026-12-23T17:17:10Z",
+     "last_checked": "2026-12-24T17:20:00Z",
+     "last_success": "2026-12-24T17:20:00Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1544,7 +3813,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:17:24Z",
+   "last_checked": "2026-12-24T17:20:23Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1552,8 +3821,8 @@
      "dest": "ALB",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:17:17Z",
-     "last_success": "2026-12-23T17:17:17Z",
+     "last_checked": "2026-12-24T17:20:12Z",
+     "last_success": "2026-12-24T17:20:12Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1569,8 +3838,8 @@
      "dest": "SYR",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:17:24Z",
-     "last_success": "2026-12-23T17:17:24Z",
+     "last_checked": "2026-12-24T17:20:23Z",
+     "last_success": "2026-12-24T17:20:23Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1595,7 +3864,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:17:30Z",
+   "last_checked": "2026-12-24T17:20:35Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1603,8 +3872,8 @@
      "dest": "DEN",
      "group": "denver",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:17:30Z",
-     "last_success": "2026-12-23T17:17:30Z",
+     "last_checked": "2026-12-24T17:20:35Z",
+     "last_success": "2026-12-24T17:20:35Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1632,7 +3901,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:18:11Z",
+   "last_checked": "2026-12-24T17:21:35Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1640,8 +3909,8 @@
      "dest": "LAX",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:17:37Z",
-     "last_success": "2026-12-23T17:17:37Z",
+     "last_checked": "2026-12-24T17:20:43Z",
+     "last_success": "2026-12-24T17:20:43Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1656,8 +3925,8 @@
      "dest": "SAN",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:17:46Z",
-     "last_success": "2026-12-23T17:17:46Z",
+     "last_checked": "2026-12-24T17:20:55Z",
+     "last_success": "2026-12-24T17:20:55Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1672,8 +3941,8 @@
      "dest": "SFO",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:17:54Z",
-     "last_success": "2026-12-23T17:17:54Z",
+     "last_checked": "2026-12-24T17:21:03Z",
+     "last_success": "2026-12-24T17:21:03Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1688,8 +3957,8 @@
      "dest": "OAK",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:18:02Z",
-     "last_success": "2026-12-23T17:18:02Z",
+     "last_checked": "2026-12-24T17:21:24Z",
+     "last_success": "2026-12-24T17:21:24Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1704,8 +3973,8 @@
      "dest": "BUR",
      "group": "california",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:18:11Z",
-     "last_success": "2026-12-23T17:18:11Z",
+     "last_checked": "2026-12-24T17:21:35Z",
+     "last_success": "2026-12-24T17:21:35Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1730,7 +3999,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:18:28Z",
+   "last_checked": "2026-12-24T17:22:09Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1738,8 +4007,8 @@
      "dest": "SEA",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:18:20Z",
-     "last_success": "2026-12-23T17:18:20Z",
+     "last_checked": "2026-12-24T17:21:44Z",
+     "last_success": "2026-12-24T17:21:44Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1754,8 +4023,8 @@
      "dest": "PDX",
      "group": "cascades",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:18:28Z",
-     "last_success": "2026-12-23T17:18:28Z",
+     "last_checked": "2026-12-24T17:22:09Z",
+     "last_success": "2026-12-24T17:22:09Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1780,7 +4049,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:18:44Z",
+   "last_checked": "2026-12-24T17:22:34Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1788,8 +4057,8 @@
      "dest": "PWM",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:18:35Z",
-     "last_success": "2026-12-23T17:18:35Z",
+     "last_checked": "2026-12-24T17:22:22Z",
+     "last_success": "2026-12-24T17:22:22Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1804,8 +4073,8 @@
      "dest": "BGR",
      "group": "maine",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:18:44Z",
-     "last_success": "2026-12-23T17:18:44Z",
+     "last_checked": "2026-12-24T17:22:34Z",
+     "last_success": "2026-12-24T17:22:34Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1831,7 +4100,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:19:26Z",
+   "last_checked": "2026-12-24T17:22:59Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1839,8 +4108,8 @@
      "dest": "JAC",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:18:57Z",
-     "last_success": "2026-12-23T17:18:57Z",
+     "last_checked": "2026-12-24T17:22:42Z",
+     "last_success": "2026-12-24T17:22:42Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1855,8 +4124,8 @@
      "dest": "BZN",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:19:06Z",
-     "last_success": "2026-12-23T17:19:06Z",
+     "last_checked": "2026-12-24T17:22:49Z",
+     "last_success": "2026-12-24T17:22:49Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1871,8 +4140,8 @@
      "dest": "IDA",
      "group": "yellowstone",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:19:26Z",
-     "last_success": "2026-12-23T17:19:26Z",
+     "last_checked": "2026-12-24T17:22:59Z",
+     "last_success": "2026-12-24T17:22:59Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1897,7 +4166,7 @@
    },
    "has_stale": false,
    "has_errors": false,
-   "last_checked": "2026-12-23T17:19:43Z",
+   "last_checked": "2026-12-24T17:23:15Z",
    "best": null,
    "frontier": null,
    "options": [
@@ -1905,8 +4174,8 @@
      "dest": "ALB",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:19:33Z",
-     "last_success": "2026-12-23T17:19:33Z",
+     "last_checked": "2026-12-24T17:23:07Z",
+     "last_success": "2026-12-24T17:23:07Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
@@ -1921,8 +4190,8 @@
      "dest": "SYR",
      "group": "adirondacks",
      "status": "no_data",
-     "last_checked": "2026-12-23T17:19:43Z",
-     "last_success": "2026-12-23T17:19:43Z",
+     "last_checked": "2026-12-24T17:23:15Z",
+     "last_success": "2026-12-24T17:23:15Z",
      "dates_searched": [
       "2027-01-19",
       "2027-02-09",
